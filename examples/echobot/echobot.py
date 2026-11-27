@@ -22,10 +22,10 @@ if prompt := st.chat_input("따라쟁이에게 물어보기"):
         }
         st.session_state.messages.append(message)
 
-    with st.chat_message("ai"):
+    with st.chat_message("assistant"):
         st.write(prompt)
         message = {
-            "role": "ai",
+            "role": "assistant",
             "content": prompt
         }
         st.session_state.messages.append(message)
