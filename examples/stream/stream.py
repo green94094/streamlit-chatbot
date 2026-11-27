@@ -8,7 +8,7 @@ st.title(":orange[:material/smart_toy:] 제미나이 챗봇")
 
 st.caption("제미나이 API를 사용한 챗봇입니다. 반응 속도를 개선했습니다.")
 
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash-lite"
 
 @st.cache_resource
 def get_client():
