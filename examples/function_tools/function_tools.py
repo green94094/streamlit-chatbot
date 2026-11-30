@@ -10,7 +10,7 @@ st.title(":blue[:material/build:] Function Tools")
 
 st.caption("챗봇에게 '말'뿐만 아니라 '행동'할 수 있는 도구(함수)를 쥐여줍니다.")
 
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash-lite"
 
 @st.cache_resource
 def get_client():

@@ -8,7 +8,7 @@ st.title(":orange[:material/smart_toy:] 제미나이 챗봇")
 
 st.caption("제미나이 API를 사용한 챗봇입니다.")
 
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash-lite"
 
 @st.cache_resource
 def get_client():
@@ -16,7 +16,7 @@ def get_client():
     api_key = os.getenv("GEMINI_API_KEY")
 
     if not api_key:
-        st.error("🔑API 키가 설정되지 않았습니다.")
+        st.error("API 키가 설정되지 않았습니다.", icon=":material/key:")
         st.stop()
 
     return genai.Client(api_key=api_key)

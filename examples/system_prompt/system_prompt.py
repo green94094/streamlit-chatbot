@@ -9,7 +9,7 @@ st.title(":orange[:material/pets:] 고양이 챗봇")
 
 st.caption("복잡한 시스템 프롬프트를 별도의 파일로 분리해 관리합니다.")
 
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash-lite"
 
 @st.cache_resource
 def get_client():
