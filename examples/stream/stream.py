@@ -33,18 +33,13 @@ if "chat_session" not in st.session_state:
 
 for message in st.session_state.messages:
     with st.chat_message(message["role"]):
-        st.write(message["content"])
+        st.markdown(message["content"])
 
 
 if prompt := st.chat_input("챗봇에게 물어보기"):
+    st.session_state.messages.append({"role": "user", "content": prompt})
     with st.chat_message("user"):
-        st.session_state.messages.append(
-            {
-                "role": "user",
-                "content": prompt
-            }
-        )
-        st.write(prompt)
+        st.markdown(prompt)
 
     with st.chat_message("assistant"):
         with st.spinner("메시지를 로딩 중입니다."):
@@ -54,7 +49,4 @@ if prompt := st.chat_input("챗봇에게 물어보기"):
                         yield chunk.text
 
             response = st.write_stream(get_streaming_response(prompt))
-            st.session_state.messages.append({
-                "role": "assistant",
-                "content": response
-            })
+    st.session_state.messages.append({"role": "assistant", "content": response})

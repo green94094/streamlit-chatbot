@@ -14,9 +14,9 @@ for message in st.session_state.messages:
 
 
 if prompt := st.chat_input("따라쟁이에게 물어보기"):
+    st.session_state.messages.append({"role": "user", "content": prompt})
     with st.chat_message("user"):
         st.markdown(prompt)
-    st.session_state.messages.append({"role": "user", "content": prompt})
 
     with st.chat_message("assistant"):
         response = prompt
