@@ -2,7 +2,7 @@ import streamlit as st
 
 count = 0
 
-if st.button("+"):
+if st.button("더하기", icon=":material/add:"):
     count += 1
 
-count
+st.write("카운트:", count)
