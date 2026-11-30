@@ -10,23 +10,16 @@ if "messages" not in st.session_state:
 
 for message in st.session_state.messages:
     with st.chat_message(message["role"]):
-        st.write(message["content"])
+        st.markdown(message["content"])
 
 
 if prompt := st.chat_input("따라쟁이에게 물어보기"):
     with st.chat_message("user"):
-        st.write(prompt)
-        message = {
-            "role": "user",
-            "content": prompt
-        }
-        st.session_state.messages.append(message)
+        st.markdown(prompt)
+    st.session_state.messages.append({"role": "user", "content": prompt})
 
     with st.chat_message("assistant"):
-        st.write(prompt)
-        message = {
-            "role": "assistant",
-            "content": prompt
-        }
-        st.session_state.messages.append(message)
+        response = prompt
+        st.markdown(response)
+    st.session_state.messages.append({"role": "assistant", "content": response})
 
