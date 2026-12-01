@@ -6,7 +6,7 @@ import os
 from dotenv import load_dotenv
 
 
-st.title(":blue[:material/build:] Function Tools")
+st.title(":orange[:material/lightbulb:] 무드등 챗봇")
 
 st.caption("챗봇에게 '말'뿐만 아니라 '행동'할 수 있는 도구(함수)를 쥐여줍니다.")
 
