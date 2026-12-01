@@ -4,4 +4,9 @@
     },
     "C_Cpp.errorSquiggles": "disabled",
     "C_Cpp.intelliSenseEngine": "disabled",
+    // 파이썬은 uv sync가 만든 프로젝트의 .venv를 써요
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+    // uv run으로 실행하니 터미널에서 가상환경을 켜지 않아요 (PowerShell 실행 정책 오류 방지)
+    "python-envs.terminal.autoActivationType": "off",
+    "python.terminal.activateEnvironment": false,
 }
